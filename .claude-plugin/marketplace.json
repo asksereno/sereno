@@ -1,0 +1,6 @@
+{
+  "name": "sereno",
+  "description": "The Sereno plugin for Claude Code.",
+  "owner": { "name": "Qhana LLC", "url": "https://asksereno.com" },
+  "plugins": [{ "name": "sereno", "source": "./" }]
+}

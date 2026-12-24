@@ -1,0 +1,9 @@
+{
+  "name": "sereno",
+  "displayName": "Sereno",
+  "description": "Watch your scheduled jobs with Sereno, ask what's failing, and find the jobs nobody is watching.",
+  "author": { "name": "Qhana LLC", "url": "https://asksereno.com" },
+  "homepage": "https://asksereno.com",
+  "repository": "https://github.com/asksereno/sereno",
+  "license": "MIT"
+}
