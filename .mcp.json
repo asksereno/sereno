@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "alerts": { "type": "http", "url": "https://asksereno.com/mcp" }
+    "Sereno": { "type": "http", "url": "https://asksereno.com/mcp" }
   }
 }

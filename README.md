@@ -14,7 +14,7 @@ claude plugin install sereno --marketplace asksereno/sereno
 
 It needs Claude Code 2.1.292 or later.
 
-Then start a new Claude Code session, type `/mcp`, pick the Sereno connection (alerts) and choose Authenticate. Your browser opens on Sereno. Sign in with your email (a new email makes your account) and press Allow. Leave "Set up and change checks" and "Silence, pause or loosen alerts" ticked, because Claude needs both to set up jobs.
+Then start a new Claude Code session, type `/mcp`, pick Sereno and choose Authenticate. Your browser opens on Sereno. Sign in with your email (a new email makes your account) and press Allow. Leave "Set up and change checks" and "Silence, pause or loosen alerts" ticked, because Claude needs both to set up jobs.
 
 If you already added Sereno to Claude Code, keep it. The plugin uses that connection, so you don't sign in twice. If it isn't signed in, sign in to it from `/mcp`.
 
@@ -42,6 +42,8 @@ Claude Code doesn't update this plugin by itself unless you turn that on. To get
 claude plugin marketplace update sereno
 claude plugin update sereno@sereno
 ```
+
+If `/mcp` then says Sereno needs authentication, sign in again. If you saved permission rules for Sereno's tools, check them too: an update can change the tools' names.
 
 To remove it:
 
